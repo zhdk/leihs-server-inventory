@@ -26,13 +26,6 @@ ZAPI-Sync Deploy
 * adjust the configuration if necessary, and
 * run `./bin/prod-sync-deploy`
 
-AGW-Auth Deploy
----------------
-
-* upgrade the `agw-auth` submodule,
-* adjust the configuration if necessary, and
-* run `./bin/prod-agw-auth-deploy`
-
 Custom Script Execution
 -----------------------
 
