@@ -17,7 +17,7 @@ context:
           include_match: ^.*$
 
       traits:
-        asdf: true
+        mise: true
         zhdk-leihs-deploy: true
 
       max_trials: 1
@@ -34,10 +34,8 @@ context:
           body: |
             #!/usr/bin/env bash
             set -euo pipefail
-            cd ${INVENTORY_DIR}
-            asdf install ruby
             cd ${LEIHS_DIR}
-            asdf install ruby
+            mise install ruby
 
         install-nodejs:
           exclusive_executor_resource: asdf-nodejs
@@ -45,7 +43,8 @@ context:
           body: |
             #!/usr/bin/env bash
             set -euo pipefail
-            asdf install nodejs
+            cd ${LEIHS_DIR}
+            mise install nodejs
 
         deploy:
           timeout: 150 minutes
